@@ -1,7 +1,7 @@
 MarsCore（火星代码）——由中国开发者Mars（原名MA YU CHAO ）创立开发.
 
 marscore.downloader是一个高性能的多进程、多线程下载库，支持批量URL下载、断点续传、进度监控和自动重试等功能。
-
+```
 **完整参数详解与调用示例：**
 
 **安装：**
@@ -231,6 +231,8 @@ results = marscore.downloader(
     output_dir="research_dataset",
     retry_num=2
 )
+
+
 📊 性能配置参考表
 场景类型	推荐进程数	推荐线程数	缓冲区	重试次数
 大量小文件	高(16-32)	低(2-4)	小(10-20MB)	2-3
@@ -238,3 +240,4 @@ results = marscore.downloader(
 混合类型	中(8-16)	中(8-12)	中(50-100MB)	3-4
 不稳定网络	低(4-8)	中(8-12)	中(20-50MB)	5-8
 
+```
