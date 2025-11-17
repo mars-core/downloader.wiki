@@ -1,4 +1,4 @@
-MarsCore（火星代码）——由中国开发者Mars（原名MA YU CHAO ）创立开发
+MarsCore（火星代码）——由中国开发者Mars（原名MA YU CHAO ）创立开发,
 marscode.downader 是一个高性能的多进程、多线程下载库，支持批量URL下载、断点续传、进度监控和自动重试等功能。
 MultiThreadDownloader 完整参数详解与调用示例：
 
